@@ -1,0 +1,23 @@
+Eventa Documentation
+
+Overview:
+Eventa is a modern event management platform with a React frontend and Node.js/Express backend using MongoDB.
+
+Setup:
+1) Install Node.js 16+ and MongoDB
+2) Create backend/.env and frontend/.env (see README)
+3) cd backend && npm install && npm run dev
+4) cd frontend && npm install && npm run dev
+
+URLs:
+Frontend: http://localhost:5173
+Backend:  http://localhost:4000
+
+Default Admin:
+Email: admin@eventa.test
+Password: Admin123!
+
+Notes:
+- Use Docker compose to run MongoDB if not installed locally (docker-compose up -d).
+- API base URL is configured via frontend/.env (VITE_API_URL).
+- Ensure CLIENT_URL in backend/.env matches the frontend URL.
